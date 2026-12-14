@@ -1,0 +1,1 @@
+# The assembler and UVM interpreter use only the Python standard library.
